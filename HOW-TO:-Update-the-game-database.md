@@ -1,4 +1,4 @@
-Grants the user the ability to update the database on demand.
+**IMPORTANT:** While the database is updating, Pyfa will become unresponsive, this is normal.  Do not try and use the database while it's updating (such as running a second instance of Pyfa).  This will cause the DB update to fail.
 
 ### To update the database from Tranquility
 1. Launch Pyfa.
